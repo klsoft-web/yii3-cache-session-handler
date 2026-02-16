@@ -1,0 +1,21 @@
+{
+    "name": "klsoft/yii3-cache-session-handler",
+    "type": "library",
+    "description": "The package implements the SessionHandlerInterface using the PSR-16 cache for storage",
+    "homepage": "https://github.com/klsoft-web/yii3-cache-session-handler",
+    "keywords": [
+        "session",
+        "cache",
+        "yii3"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "psr/simple-cache": "^2.0|^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Klsoft\\Yii3CacheSessionHandler\\": "src"
+        }
+    }
+}
